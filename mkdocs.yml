@@ -19,5 +19,9 @@ plugins:
   - search:
       lang: ja
 nav:
-  - はじめに: index.md
+  - はじめに:
+    - アプリ概要: hajime/index.md
+    - 画面の見方: hajime/display.md
   - 基本ルール: rule.md
+  - モード: mode.md
+  - 履歴機能: history.md
